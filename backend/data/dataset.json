@@ -1,0 +1,36 @@
+{
+  "categories": {
+    "Programming": ["javascript", "python", "java", "c++", "c#", "ruby", "go", "typescript", "swift", "kotlin", "php"],
+    "Core": ["data structures", "algorithms", "system design", "operating systems", "networking", "oop"],
+    "Cloud": ["aws", "azure", "gcp", "docker", "kubernetes", "terraform", "ci/cd", "linux"],
+    "Tools": ["git", "github", "jira", "postman", "figma", "vs code", "webpack", "babel"],
+    "Data": ["sql", "mysql", "postgresql", "mongodb", "redis", "elasticsearch", "machine learning", "pandas", "numpy"]
+  },
+  "roles": [
+    {
+      "company": "Google",
+      "role": "Software Engineer",
+      "requiredSkills": ["python", "c++", "data structures", "algorithms", "system design", "go"]
+    },
+    {
+      "company": "Amazon",
+      "role": "Backend Engineer",
+      "requiredSkills": ["java", "aws", "sql", "data structures", "system design", "linux"]
+    },
+    {
+      "company": "Microsoft",
+      "role": "Full Stack Developer",
+      "requiredSkills": ["c#", "javascript", "typescript", "azure", "sql", "git"]
+    },
+    {
+      "company": "Netflix",
+      "role": "Cloud Architect",
+      "requiredSkills": ["aws", "python", "java", "docker", "kubernetes", "system design"]
+    },
+    {
+      "company": "Meta",
+      "role": "Frontend Developer",
+      "requiredSkills": ["javascript", "typescript", "react", "css", "html", "git"]
+    }
+  ]
+}
